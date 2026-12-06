@@ -21,6 +21,7 @@
     "url": "https://github.com/smarthomesven/homey-banlanx/issues"
   },
   "brandColor": "#917cf8",
+  "homeyCommunityTopicId": 163163,
   "permissions": [
     "homey:wireless:ble"
   ],
