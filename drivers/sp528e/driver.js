@@ -12,12 +12,6 @@ module.exports = class MyDriver extends Homey.Driver {
     this.log('MyDriver has been initialized');
   }
   async onPair(session) {
-    session.setHandler('showView', async (viewId) => {
-      if (viewId === 'login') {
-        await session.showView('list_devices');
-      }
-    });
-
     session.setHandler('login', async (data) => {
       try {
         const email = data.email;
