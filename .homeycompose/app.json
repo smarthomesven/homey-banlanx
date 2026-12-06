@@ -1,0 +1,36 @@
+{
+  "id": "com.ledhue.app",
+  "version": "1.0.0",
+  "compatibility": ">=12.4.0",
+  "sdk": 3,
+  "runtime": "nodejs",
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "BanlanX"
+  },
+  "description": {
+    "en": "New experience of light control"
+  },
+  "category": [
+    "lights"
+  ],
+  "source": "https://github.com/smarthomesven/homey-banlanx",
+  "bugs": {
+    "url": "https://github.com/smarthomesven/homey-banlanx/issues"
+  },
+  "brandColor": "#917cf8",
+  "permissions": [
+    "homey:wireless:ble"
+  ],
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "author": {
+    "name": "Sven Serlier",
+    "email": "sven@dypodex.com"
+  }
+}
